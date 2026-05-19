@@ -1,0 +1,13 @@
+role|name|password
+admin|admin|123
+user|user|123
+user|jawa|123
+user|ada|123
+
+user|as|12
+user|sa|12
+user|fd|12
+user|gf|12
+user|ed|12
+user|asoy|129
+admin|as|1

@@ -1,0 +1,11 @@
+ID|USER|LAPANGAN|JAM_MULAI|DURASI|JAM_SELESAI|STATUS
+1|jawa|1|19:00|1|20:00|done
+2|jawa|1|18:00|1|19:00|done
+3|jawa|1|20:00|1|21:00|done
+4|jawa|1|18:00|3|21:00|done
+5|jawa|2|18:00|1|19:00|cancel
+6|jawa|2|18:00|2|20:00|done
+7|jawa|2|20:00|1|21:00|done
+8|sa|4|18:00|2|20:00|cancel
+9|gf|3|18:00|3|21:00|acc
+10|ed|2|20:00|1|21:00|pending

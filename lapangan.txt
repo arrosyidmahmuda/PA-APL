@@ -1,0 +1,3 @@
+1|lapangan 1|200000|ready
+2|lapangan 2|200000|ready
+3|lapangan 3|150000|ready
